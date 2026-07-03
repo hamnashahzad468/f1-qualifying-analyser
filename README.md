@@ -48,4 +48,4 @@ car setup decisions for the race.
 
 ## Author
 
-Hamna Shahzad — BS Electrical Engineering, International Islamic University Islamabad
+Hamna Shahzad — BS Electrical Engineering Student
